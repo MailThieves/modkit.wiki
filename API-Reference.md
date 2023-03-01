@@ -35,12 +35,8 @@ You can use the build in [JavaScript API for WebSockets](https://developer.mozil
 The modkit will accept connections from **clients**. Clients are any device running the interface. This could be a desktop, smartphone, tablet, etc. Each client needs to have a unique identifier so that the modkit can tell them apart. This requires an extra step. We'll need to connect to a **websocket url**, which contains a unique URL specific to that client.
 
 ## Getting the WebSocket URL
-To get the websocket URL, we'll need to send a GET request to the modkit at the `/register` route. Here's a JavaScript code example on how this can be done. With the modkit server running, run this code in your browsers terminal
+To get the websocket URL, we'll need to send a GET request to the modkit at the `/register` route. With the modkit running, you can go to `http://localhost:3012/register` in your browser to get a WS url. This is good for testing, but later we'll need to retrieve this with JavaScript.
 
-```js
-var xmlHttp = new XMLHttpRequest();
-xmlHttp.open("GET", "localhost:3012/register", false);
-xmlHttp.send(null);
-let response = JSON.parse(xmlHttp.responseText);
-console.log(response);
-```
+More to come later...
+
+
