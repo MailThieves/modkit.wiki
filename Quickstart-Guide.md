@@ -17,18 +17,24 @@ $ cargo run
 from within the project. This will rebuild (if necessary) and run the code.
 
 ## Setting Up the Database
-You'll need to create a database file and set an environment variable to tell the program where the database file is. You can do that like this (on Linux, I haven't tested on Windows yet)
+You'll need to create a database file, create the proper tables, and set an environment variable to tell the program where the database file is. You can do that like this (on Linux, I haven't tested on Windows yet)
 
 ```
+# First, install sqlx-cli if you haven't already
+$ cargo install sqlx-cli
+
 # Just create an empty file with a .db extension
 $ touch test_db.db
+
+# Use sqlx to create the database table
+$ sqlx migrate run
 
 # set the environment variable
 # "sqlite" tells the program to use the SQLite schema
 $ export DATABASE_URL=sqlite:test_db.db
 ```
 
-Note that closing your terminal will clear the env variable, and you'll need to run that second step again.
+Note that closing your terminal will clear the env variable, and you'll need to run that last step again.
 
 
 ## Problems
