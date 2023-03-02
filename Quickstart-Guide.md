@@ -30,5 +30,7 @@ $ touch modkit.db
 $ sqlx migrate run --database-url sqlite:modkit.db
 ```
 
+you'll also need to set the database url environment variable like this: `export DATABASE_URL=sqlite:modkit.db`
+
 ## Problems
 You may need to install `sqlite3` if you get repeated database errors. I'm not sure if this is required. You may also need `openssl` installed. Let Luke know if you run into issues.
