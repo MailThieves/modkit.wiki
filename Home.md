@@ -2,4 +2,4 @@ This is the documentation for the MailThieves/modkit repository. It will provide
 
 Index:
 * [Quickstart guide](https://github.com/MailThieves/modkit/wiki/Quickstart-Guide)
-* API Reference
+* [API Reference](https://github.com/MailThieves/modkit/wiki/API-Reference)
