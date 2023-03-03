@@ -46,7 +46,9 @@ To compile, just run
 $ cargo run
 ```
 
-from within the project. This will rebuild (if necessary) and run the code.
+from within the project. Note that this may take several minutes the first time as it compiles all the dependencies, but from now on it will be instant unless you make changes. Cargo only recompiles the changes that you make to the project, not the whole thing.
+
+You should see a lot of informational output. This means the server is running. Try to edit `sensor.txt` to be a `1` or `0` and save it and see what happens. you can also open the front end and it should connect automatically.
 
 ## Problems
 You may need to install `sqlite3` if you get repeated database errors. I'm not sure if this is required. Let Luke know if you run into issues.
