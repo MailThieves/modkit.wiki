@@ -8,7 +8,7 @@ There are a few things you need to do:
 ## Install Dependencies
 You'll need the following
 * `cargo` and `rustup` -- [follow the directions here](https://rustup.rs/). This may take several minutes.
-* `sqlx-cli` -- This is to set up the database. You install it using cargo, with `cargo install sqlx-cli`. This will also take a minute or two
+* `sqlx-cli` -- This is to set up the database. You install it using cargo. After the above step is done, run `cargo install sqlx-cli`. This will also take a minute or two.
 
 ## Clone the project
 Clone the project with Git. Everyone should have access to clone.
